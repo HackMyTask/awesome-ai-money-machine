@@ -57,6 +57,7 @@ Ini bukan sekedar list tools. Ini **persenjataan pertama kamu** sebelum kompetit
 | **ChatGPT** | Nulis dari nol = 3 jam → 10 menit | [chatgpt.com](https://chatgpt.com) |
 | **Claude AI** | Analisis dokumen panjang, konteks 200K token | [claude.ai](https://claude.ai) |
 | **Perplexity AI** | Research tanpa buka 20 tab | [perplexity.ai](https://perplexity.ai) |
+| **Hermes Startup** | Panduan gratis dapat dollar pertama pakai Hermes Agent: 10 pertanyaan → 3 ide bisnis (tanpa jaminan income), opsional bayar sekali US$10 untuk dibangunkan & dijalankan | [hermesstartup.com](https://hermesstartup.com) |
 | **Gemini** | Multimodal — gambar, dokumen, audio | [gemini.google.com](https://gemini.google.com) |
 | **Mistral Le Chat** | European LLM, fast, free tier generous | [chat.mistral.ai](https://chat.mistral.ai) |
 
