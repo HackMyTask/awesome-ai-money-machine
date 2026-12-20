@@ -59,6 +59,7 @@ Ini bukan sekedar list tools. Ini **persenjataan pertama kamu** sebelum kompetit
 | **Perplexity AI** | Research tanpa buka 20 tab | [perplexity.ai](https://perplexity.ai) |
 | **Gemini** | Multimodal — gambar, dokumen, audio | [gemini.google.com](https://gemini.google.com) |
 | **Mistral Le Chat** | European LLM, fast, free tier generous | [chat.mistral.ai](https://chat.mistral.ai) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ### 🎨 AI Image & Visual Generation
 
