@@ -314,6 +314,7 @@ Model Context Protocol — extend kemampuan AI dengan tool eksternal:
 - **LLM Pricing:** GPT-4o, Claude Sonnet, Gemini 1.5 Pro — bandingkan per token sebelum scale
 - **Automation Hosting:** VPS $4–$6/bulan cukup untuk 90% use case di repo ini
 - **Free Alternatives:** Groq (free, fast), Google AI Studio (free tier generous), Mistral API
+- **Subscription Price Check:** [Shuka Planet](https://shukaplanet.com) — bandingkan harga publik langganan AI (ChatGPT Plus, Claude Pro, Gemini) + API JSON gratis di https://shukaplanet.com/api/prices.json sebelum beli/perpanjang
 
 ### ⚠️ Security Warnings
 
